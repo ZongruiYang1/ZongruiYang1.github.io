@@ -74,9 +74,9 @@ author_profile: true
 
   {% if has_arxiv or has_journal %}
     <p class="archive__item-excerpt">
-      {% if has_arxiv %}<a href="{{ arxiv_href }}">arXiv</a>{% endif %}
+      {% if has_arxiv %}<a href="{{ arxiv_href }}" target="_blank" rel="noopener noreferrer">arXiv</a>{% endif %}
       {% if has_arxiv and has_journal %} · {% endif %}
-      {% if has_journal %}<a href="{{ journal_href }}">Journal</a>{% endif %}
+      {% if has_journal %}<a href="{{ journal_href }}" target="_blank" rel="noopener noreferrer">Journal</a>{% endif %}
     </p>
   {% endif %}
 </article>
